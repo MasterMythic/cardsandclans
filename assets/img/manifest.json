@@ -121,7 +121,7 @@
    0.5698
   ]
  },
- "_totalBytes": 7755169,
+ "_totalBytes": 8919907,
  "apple-touch-icon.png": {
   "w": 180,
   "h": 180,
@@ -160,7 +160,7 @@
  "art-evergrowth_ixxa.webp": {
   "w": 640,
   "h": 640,
-  "bytes": 66944
+  "bytes": 89708
  },
  "art-evergrowth_ravager_alpha.webp": {
   "w": 640,
@@ -175,7 +175,7 @@
  "art-lunar_aria_vance.webp": {
   "w": 640,
   "h": 640,
-  "bytes": 50766
+  "bytes": 59130
  },
  "art-lunar_orbital_lance.webp": {
   "w": 640,
@@ -295,7 +295,27 @@
  "badge-power.webp": {
   "w": 160,
   "h": 160,
-  "bytes": 8630
+  "bytes": 6144
+ },
+ "campaign-bible.webp": {
+  "w": 1400,
+  "h": 933,
+  "bytes": 243676
+ },
+ "campaign-bom.webp": {
+  "w": 1400,
+  "h": 933,
+  "bytes": 341180
+ },
+ "campaign-morrow.webp": {
+  "w": 1400,
+  "h": 933,
+  "bytes": 164530
+ },
+ "campaign-novasiege.webp": {
+  "w": 1400,
+  "h": 933,
+  "bytes": 342930
  },
  "coin.webp": {
   "w": 320,
@@ -370,7 +390,7 @@
  "frame-concord-spell.webp": {
   "w": 640,
   "h": 960,
-  "bytes": 76044
+  "bytes": 78392
  },
  "frame-concord-unit.webp": {
   "w": 640,
@@ -395,7 +415,7 @@
  "frame-lunar-spell.webp": {
   "w": 640,
   "h": 960,
-  "bytes": 83404
+  "bytes": 84180
  },
  "frame-lunar-unit.webp": {
   "w": 640,
@@ -410,7 +430,7 @@
  "frame-nayrev-spell.webp": {
   "w": 640,
   "h": 960,
-  "bytes": 112748
+  "bytes": 112204
  },
  "frame-nayrev-unit.webp": {
   "w": 640,
@@ -445,7 +465,7 @@
  "frame-veyran-spell.webp": {
   "w": 640,
   "h": 960,
-  "bytes": 107784
+  "bytes": 107738
  },
  "frame-veyran-unit.webp": {
   "w": 640,
@@ -465,17 +485,17 @@
  "hero-1600.webp": {
   "w": 1600,
   "h": 900,
-  "bytes": 190152
+  "bytes": 251338
  },
  "hero-2560.webp": {
   "w": 2560,
   "h": 1440,
-  "bytes": 355156
+  "bytes": 480604
  },
  "hero-portrait.webp": {
   "w": 1024,
   "h": 1536,
-  "bytes": 243844
+  "bytes": 328404
  },
  "holo-axiom.webp": {
   "w": 820,
@@ -490,12 +510,12 @@
  "holo-evergrowth.webp": {
   "w": 820,
   "h": 820,
-  "bytes": 145404
+  "bytes": 174096
  },
  "holo-lunar.webp": {
   "w": 820,
   "h": 820,
-  "bytes": 85680
+  "bytes": 99206
  },
  "holo-nayrev.webp": {
   "w": 820,
@@ -522,39 +542,29 @@
   "h": 323,
   "bytes": 109656
  },
- "path.webp": {
-  "w": 1600,
-  "h": 1066,
-  "bytes": 131848
- },
- "road-1.webp": {
-  "w": 1400,
-  "h": 933,
-  "bytes": 325674
- },
  "road-3.webp": {
   "w": 1400,
   "h": 933,
   "bytes": 239112
  },
- "road-5.webp": {
-  "w": 1400,
-  "h": 933,
-  "bytes": 257164
+ "world-bible.webp": {
+  "w": 760,
+  "h": 1140,
+  "bytes": 206534
  },
  "world-bom.webp": {
   "w": 760,
   "h": 1140,
-  "bytes": 151770
+  "bytes": 273530
+ },
+ "world-morrow.webp": {
+  "w": 760,
+  "h": 1140,
+  "bytes": 162204
  },
  "world-novasiege.webp": {
   "w": 760,
   "h": 1140,
-  "bytes": 152588
- },
- "world-politics.webp": {
-  "w": 760,
-  "h": 1140,
-  "bytes": 99414
+  "bytes": 204024
  }
 }

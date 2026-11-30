@@ -60,7 +60,7 @@
       `</div>`;
     el.setAttribute('aria-label', describe(c));
     // set through the CSSOM (not style="" attributes) so the page's strict CSP allows it
-    el.querySelector('.cc-card__foil').style.setProperty('--mask', `url(${IMG}frame-${c.faction}-${kind}.webp)`);
+    el.querySelector('.cc-card__foil').style.setProperty('--mask', `url(../${IMG}frame-${c.faction}-${kind}.webp)`);
     el.querySelector('.cc-card__name').style.setProperty('--nl', String(Math.max(12, c.name.length)));
     const st = {
       el, id, tilt: [0, 0], target: [0, 0], vel: [0, 0], hover: false, drag: false,
