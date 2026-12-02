@@ -32,8 +32,24 @@
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/cards.css">
+<link rel="stylesheet" href="css/gate.css">
+<script src="js/gate.js" defer></script>
 </head>
-<body>
+<body class="is-locked">
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="gate__card">
+    <img class="gate__emblem" src="assets/img/emblem.webp" alt="" width="64" height="64">
+    <p class="gate__eyebrow">Tester Access</p>
+    <h2 class="gate__title" id="gate-title">Cards &amp; Clans</h2>
+    <p class="gate__lede">Enter the tester password to view the site and download the build.</p>
+    <div class="gate__form">
+      <label class="sr-only" for="gate-input">Password</label>
+      <input class="gate__input" id="gate-input" type="password" autocomplete="current-password" placeholder="Enter password" aria-describedby="gate-error">
+      <button class="gate__btn" id="gate-submit" type="button">Unlock</button>
+    </div>
+    <p class="gate__error" id="gate-error" role="alert" aria-live="polite"></p>
+  </div>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="top">
