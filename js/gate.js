@@ -3,7 +3,7 @@
   'use strict';
 
   const SALT = 'cardsandclans-gate-v1:';
-  const EXPECTED_HASH = '40503bc375332538af5f0c634e7e24bc9acf12f66f63f36b254f0886cdb15116';
+  const EXPECTED_HASH = 'ab9a238756270a24395cb004bdb5fbc3769505d37517659ce8ac306378593c19';
   const STORAGE_KEY = 'cc_gate_v1';
 
   const gate = document.getElementById('gate');
