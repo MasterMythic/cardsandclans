@@ -204,6 +204,10 @@ p { margin: 0; }
 
 .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.world-shot { border-radius: 6px; overflow: hidden; border: 1px solid var(--line-hi); margin-bottom: 12px; }
+.world-shot img { width: 100%; height: auto; display: block; }
+.hero-shot { margin-top: 26px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line-hi); box-shadow: 0 20px 56px rgba(0,0,0,0.65); }
+.hero-shot img { width: 100%; height: auto; display: block; }
 
 .card {
   background: var(--panel);
