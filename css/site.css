@@ -191,7 +191,7 @@ p { margin: 0; text-wrap: pretty; }
 .worlds__head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 clamp(30px, 5vw, 90px); align-items: end; margin-bottom: 50px; }
 .worlds__head .eyebrow { grid-column: 1 / -1; }
 .worlds__head p:not(.eyebrow) { color: #d4ccbb; max-width: 34em; }
-.worlds__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+.worlds__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
 .world { position: relative; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
 .world img { width: 100%; height: 100%; aspect-ratio: 2 / 3; object-fit: cover; object-position: 50% 15%; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
 .world:hover img { transform: scale(1.04); }

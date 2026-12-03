@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "download": "https://mastermythic.github.io/cardsandclans/",
-  "zip": "https://github.com/MasterMythic/cardsandclans/releases/latest/download/CardsAndClans-Windows.zip",
-  "notes": "0.5.0: Cards & Clans: Covenantfall — unified standalone build combining the Book of Mormon, Old Testament, Apocrypha and Book of Enoch (14 armies, 1,119 cards, 14 Clan Campaigns with booster-pack unlocks, 17 coached Training lessons, dual-tradition soundtrack, Deck Builder and Online battles). Extract to a fresh folder and run Cards & Clans - Covenantfall.exe. Both online players must use 0.5.0."
+  "zip": "https://github.com/MasterMythic/cardsandclans/releases/download/v0.6.0/CardsAndClans-Windows.zip",
+  "notes": "0.6.0: Cards & Clans — One Engine, Three Worlds. Nova Siege (8 armies), Cards & Clans: Covenantfall (14 armies uniting Book of Mormon, Bible, Enoch & Apocrypha), and Of Morrow and Mace (10 armies). 32 Clan Campaigns with 3D metallic booster-pack unlocks & Vault, custom OSTs & per-clan pack audio kits, 3D campaign dioramas & star systems, coached Training lessons, Deck Builder Alliances, and Online battles. Extract to a fresh folder and run Cards & Clans.exe."
 }
