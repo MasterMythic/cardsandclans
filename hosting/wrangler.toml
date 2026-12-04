@@ -1,0 +1,15 @@
+name = "cards-and-clans"
+main = "worker.mjs"
+compatibility_date = "2026-12-04"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "./site"
+binding = "ASSETS"
+run_worker_first = true
+html_handling = "none"
+
+[[r2_buckets]]
+binding = "BUILDS"
+bucket_name = "cardsandclans-private"
