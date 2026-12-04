@@ -1,0 +1,12 @@
+name = "cards-and-clans-import"
+main = "import.mjs"
+compatibility_date = "2026-12-04"
+workers_dev = false
+preview_urls = false
+
+[[r2_buckets]]
+binding = "BUILDS"
+bucket_name = "cardsandclans-private"
+
+[triggers]
+crons = ["*/10 * * * *"]
