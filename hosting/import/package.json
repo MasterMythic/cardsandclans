@@ -1,0 +1,5 @@
+{
+  "name": "cards-and-clans-import",
+  "private": true,
+  "devDependencies": { "wrangler": "4.171.0" }
+}
