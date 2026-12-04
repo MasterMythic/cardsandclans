@@ -1,0 +1,11 @@
+{
+  "name": "cards-and-clans-hosting",
+  "private": true,
+  "scripts": {
+    "build": "python3 stage.py",
+    "test": "node --test worker.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.0"
+  }
+}
